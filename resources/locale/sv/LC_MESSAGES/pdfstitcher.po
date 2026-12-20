@@ -9,9 +9,9 @@ msgstr ""
 "Project-Id-Version: pdfstitcher VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2024-08-12 08:24-0600\n"
-"PO-Revision-Date: 2026-02-02 19:01+0000\n"
-"Last-Translator: Stefan Bjornelund the Gnome "
-"<stefan.bjornelund.gnome@gmail.com>\n"
+"PO-Revision-Date: 2026-12-20 16:30+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/pdfstitcher/user-"
 "interface/sv/>\n"
 "Language: sv\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.16-dev\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "Generated-By: Babel 2.16.0\n"
 
 #: pdfstitcher/bug_info.py:28
@@ -67,9 +67,8 @@ msgid "Warning! Output is larger than {} {}, may not open correctly."
 msgstr "Varning! Resultatet är större än {} {}, kanske inte öppnas korrekt."
 
 #: pdfstitcher/cli/app.py:19 pdfstitcher/cli/app.py:295
-#, fuzzy
 msgid "Tile Options"
-msgstr "Alternativ för brickor"
+msgstr "Inställningar för siduppdelning"
 
 #: pdfstitcher/cli/app.py:20
 msgid ""
@@ -80,9 +79,8 @@ msgstr ""
 "sidorna att kopieras utan sida vid sida."
 
 #: pdfstitcher/cli/app.py:31
-#, fuzzy
 msgid "Number of rows in tiled grid."
-msgstr "Antal rader i det kaklade rutnätet."
+msgstr "Antal rader i rutnätet för siduppdelning."
 
 #: pdfstitcher/cli/app.py:38
 msgid "Number of columns in tiled grid."
@@ -213,11 +211,9 @@ msgid "Invalid trim value specified, ignoring"
 msgstr "Ogiltigt trimvärde angivet, ignorerar"
 
 #: pdfstitcher/cli/app.py:235
-#, fuzzy
 msgid "No output file specified, showing input document info and exiting."
 msgstr ""
-"Ingen resultatfil specificerad, visar inmatningsdokumentinformation och "
-"resultat."
+"Ingen utdatafil har angetts. Visar information om indatafilen och avslutar."
 
 #: pdfstitcher/cli/app.py:280
 msgid "Layer"
@@ -295,9 +291,8 @@ msgstr ""
 #. make the content meaningless, but still have the same structure for
 #. debugging purposes.
 #: pdfstitcher/gui/dialogs.py:171
-#, fuzzy
 msgid "Create mangled PDF (Beta)"
-msgstr "Skapa förvrängda PDF-filer (beta)"
+msgstr "Skapa en förvanskad PDF (beta)"
 
 #: pdfstitcher/gui/dialogs.py:182
 msgid "Report Via GitHub"
@@ -321,9 +316,8 @@ msgid "No PDF loaded"
 msgstr "Ingen PDF laddad"
 
 #: pdfstitcher/gui/dialogs.py:242
-#, fuzzy
 msgid "Choose a location to save the mangled PDF"
-msgstr "Välj en plats att spara den förvrängda PDF-filen"
+msgstr "Välj var den förvanskade PDF-filen ska sparas"
 
 #: pdfstitcher/gui/dialogs.py:252
 msgid "Mangling PDF with {} pages"
@@ -338,14 +332,12 @@ msgid "Mangled PDF saved to {}."
 msgstr "Mangled PDF sparad till {}."
 
 #: pdfstitcher/gui/dialogs.py:267
-#, fuzzy
 msgid "Please attach to GitHub issue or email."
-msgstr "Vänligen bifoga GitHub problemet eller e-postmeddelandet."
+msgstr "Bifoga till ett GitHub-ärende eller ett e-postmeddelande."
 
 #: pdfstitcher/gui/dialogs.py:268
-#, fuzzy
 msgid "Success"
-msgstr "Framgång"
+msgstr "Klart"
 
 #: pdfstitcher/gui/dialogs.py:271
 msgid "Failed to mangle PDF"
@@ -372,9 +364,8 @@ msgid "Save current line properties"
 msgstr "Spara nuvarande linje egenskaper"
 
 #: pdfstitcher/gui/dialogs.py:348
-#, fuzzy
 msgid "Default open directory"
-msgstr "Standard katalog att öppna"
+msgstr "Standardkatalog för öppning"
 
 #: pdfstitcher/gui/dialogs.py:368
 msgid "Default save directory"
@@ -445,23 +436,20 @@ msgid "Process Layers"
 msgstr "Bearbetar lager"
 
 #: pdfstitcher/gui/io_tab.py:147
-#, fuzzy
 msgid "Tile pages"
-msgstr "Kakelsidor"
+msgstr "Dela upp sidor"
 
 #: pdfstitcher/gui/io_tab.py:178
 msgid "Process layers then tile pages and save"
 msgstr "Bearbeta lager, sedan sida vid sida sidor och spara"
 
 #: pdfstitcher/gui/io_tab.py:181
-#, fuzzy
 msgid "Process layers and save without tiling pages"
-msgstr "Bearbeta lager och spara utan att kakla sidor"
+msgstr "Bearbeta lager och spara utan att dela upp sidor"
 
 #: pdfstitcher/gui/io_tab.py:184
-#, fuzzy
 msgid "Tile pages and save without processing layers"
-msgstr "Kakla sidor och spara utan bearbetningsskikt"
+msgstr "Dela upp sidor och spara utan att bearbeta lager"
 
 #: pdfstitcher/gui/io_tab.py:188
 msgid "Open the PDF and save selected page range without modifying"
@@ -572,9 +560,8 @@ msgid "Select all"
 msgstr "Välj alla"
 
 #: pdfstitcher/gui/main_frame.py:44
-#, fuzzy
 msgid "Tile Pages"
-msgstr "Kakelsidor"
+msgstr "Dela upp sidor"
 
 #: pdfstitcher/gui/main_frame.py:46
 msgid "Layers"
@@ -750,7 +737,6 @@ msgstr "Moturs"
 
 #. translation_note: Rotates 180 degrees. Not exposed in PDFStitcher GUI
 #: pdfstitcher/gui/tile_tab.py:124 pdfstitcher/processing/pagetiler.py:30
-#, fuzzy
 msgid "Turn Around"
 msgstr "Vänd om"
 
@@ -852,9 +838,8 @@ msgid "Warning: pages {} have a different size than the page before"
 msgstr "Varning: sidor {} har en annan storlek än sidan innan"
 
 #: pdfstitcher/processing/pagetiler.py:341
-#, fuzzy
 msgid "No pages to tile"
-msgstr "Inga sidor att kakla"
+msgstr "Inga sidor att dela upp"
 
 #: pdfstitcher/processing/pagetiler.py:349
 msgid "Warning: requested {} columns, but there are only {} pages"
@@ -865,9 +850,8 @@ msgid "Warning: requested {} rows, but there are only {} pages"
 msgstr "Varning: begärda {} rader, men det finns bara {} sidor"
 
 #: pdfstitcher/processing/pagetiler.py:378
-#, fuzzy
 msgid "Error: cannot tile {} pages with {} rows and {} columns"
-msgstr "Fel: kan inte kakel {} sidor med {} rader och {} kolumner"
+msgstr "Fel: kan inte dela upp {} sidor i {} rader och {} kolumner"
 
 #: pdfstitcher/processing/pagetiler.py:383
 msgid "filling columns first, the last column would be empty."
